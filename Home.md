@@ -1,4 +1,4 @@
-##Welcome to the Jester-1987.github.io wiki!
+# Welcome to the Jester-1987.github.io wiki!
 
 * The Jester-1987 homepage
     * My own personal site hosted on Github (Jester-1987.github.io) coded by hand (maybe a little ChatGPT for the fiddly bits)
